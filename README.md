@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Gurneev 👋
 
-<!--
-**gurneevkaurgrewal/gurneevkaurgrewal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student
 
-Here are some ideas to get you started:
+💻 Currently learning:
+- C++
+- Data Structures & Algorithms
+- Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Goals:
+- Complete Striver A2Z DSA Sheet
+- Build projects
+- Get internships
+
+📫 Connect with me on GitHub!
